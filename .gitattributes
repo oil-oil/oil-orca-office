@@ -1,0 +1,3 @@
+* -text
+assets/vendor/three.mjs -diff linguist-vendored
+assets/vendor/draco/draco_wasm_wrapper.js -diff linguist-vendored

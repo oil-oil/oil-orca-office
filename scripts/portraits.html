@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <title>Oil Office · Agent close-ups</title>
+  <style>
+    body {
+      margin: 0;
+      background: radial-gradient(ellipse at 50% 28%, #fffdfa 0%, #eef4f9 74%, #e5edf7);
+      color: #23394d;
+      font:
+        650 23px/1.2 -apple-system,
+        sans-serif;
+      letter-spacing: -0.45px;
+    }
+    canvas {
+      display: block;
+      width: 100vw;
+      height: 100vh;
+    }
+    span {
+      position: absolute;
+      transform: translate(-50%, 0);
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+    span:before {
+      content: '';
+      width: 10px;
+      height: 10px;
+      background: var(--accent);
+      border-radius: 50%;
+    }
+  </style>
+  <canvas></canvas>
+  <script type="module" src="./portraits.mjs"></script>
+</html>

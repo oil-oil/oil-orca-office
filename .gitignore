@@ -1,0 +1,7 @@
+node_modules/
+.orca/
+*.oiloffice
+!assets/view/**/*.oiloffice
+*.log
+.DS_Store
+.env*

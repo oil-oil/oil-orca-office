@@ -1,0 +1,181 @@
+<!doctype html>
+<meta charset="utf-8" />
+<title>Oil Office · README cards</title>
+<style>
+  :root {
+    --paper: #f7eddc;
+    --ink: #2a211b;
+    --soft: #6d5a4b;
+    --steel: #23262a;
+    --walnut: #5d3f2d;
+    --brick: #a4553b;
+    --brass: #d9a45c;
+  }
+  * {
+    box-sizing: border-box;
+    margin: 0;
+  }
+  body {
+    width: 1200px;
+    background: transparent;
+    color: var(--ink);
+    font:
+      500 20px/1.35 'Helvetica Neue',
+      Arial,
+      sans-serif;
+  }
+  .card {
+    position: relative;
+    width: 1200px;
+    border-radius: 28px;
+    overflow: hidden;
+  }
+  strong {
+    font-weight: 750;
+  }
+
+  /* A steel loft window. Every pane looks out on the same house. */
+  #themes {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    padding: 14px;
+    background: var(--steel);
+  }
+  figure {
+    position: relative;
+    overflow: hidden;
+    border-radius: 5px;
+    height: 208px;
+  }
+  figure.big {
+    grid-column: span 2;
+    height: 366px;
+  }
+  figure:first-child {
+    border-top-left-radius: 17px;
+  }
+  figure:nth-child(2) {
+    border-top-right-radius: 17px;
+  }
+  figure:nth-child(5) {
+    border-bottom-left-radius: 17px;
+  }
+  figure:last-child {
+    border-bottom-right-radius: 17px;
+  }
+  figure img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  figcaption {
+    position: absolute;
+    left: 14px;
+    bottom: 14px;
+    padding: 6px 15px 7px;
+    border-radius: 30px;
+    background: #fbf4e8f2;
+    font-size: 21px;
+    font-weight: 700;
+  }
+  figcaption span {
+    font-weight: 450;
+    color: var(--soft);
+  }
+  figure:not(.big) figcaption {
+    left: 10px;
+    bottom: 10px;
+    padding: 4px 13px 5px;
+    font-size: 19px;
+  }
+
+  /* Everybody on the shelf. */
+  #cast canvas {
+    display: block;
+    width: 1200px;
+  }
+  #cast span {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    white-space: nowrap;
+    font-size: 19px;
+    font-weight: 650;
+    color: #fbeeda;
+  }
+
+  /* The boss's drawer, and three lamps on a dimmer. */
+  #perks {
+    background: var(--paper);
+  }
+  .drawer {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    padding: 34px 26px 32px;
+    text-align: center;
+  }
+  .drawer img {
+    width: 164px;
+    height: 164px;
+    margin-bottom: 8px;
+    filter: drop-shadow(0 10px 9px #4a2d1a2e);
+  }
+  .drawer strong,
+  .drawer small {
+    display: block;
+  }
+  .drawer strong {
+    font-size: 23px;
+  }
+  .drawer small {
+    font-size: 18.5px;
+    line-height: 1.28;
+    padding: 3px 8px 0;
+    color: var(--soft);
+  }
+  .lamps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    background: var(--steel);
+    color: #f8ecd9;
+    height: 262px;
+  }
+  .lamp {
+    position: relative;
+    padding: 128px 0 0;
+    text-align: center;
+    overflow: hidden;
+  }
+  .lamp svg {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 400px;
+    height: 262px;
+  }
+  .lamp strong,
+  .lamp small {
+    position: relative;
+    display: block;
+  }
+  .lamp strong {
+    font-size: 47px;
+    line-height: 1.05;
+    letter-spacing: -0.5px;
+  }
+  .lamp strong em {
+    font:
+      600 21px 'Helvetica Neue',
+      Arial,
+      sans-serif;
+    letter-spacing: 0;
+    opacity: 0.8;
+  }
+  .lamp small {
+    font-size: 20px;
+    margin-top: 5px;
+    opacity: 0.86;
+  }
+</style>
+<body></body>

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Oil Office</title>
+    <link rel="stylesheet" href="./office.css" />
+    <link rel="modulepreload" href="../assets/vendor/three.mjs" />
+    <link rel="modulepreload" href="./stage.mjs" />
+    <link rel="modulepreload" href="./room.mjs" />
+  </head>
+  <body>
+    <main class="loading">
+      <canvas id="art"></canvas>
+      <div id="pins"></div>
+      <div id="message" role="status">
+        <span id="note">Oil Office …</span><progress id="load"></progress>
+      </div>
+      <div id="toast" class="pop" role="status"></div>
+    </main>
+    <header>
+      <h1>
+        <svg width="28" height="28" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <rect width="40" height="40" rx="13" fill="#153d48" />
+          <path
+            fill="#8fe7d0"
+            d="M5 22Q6 13 18 14L21 9Q25 10 26 16Q31 20 33 14L36 11L35 18Q32 27 22 30Q10 32 5 22Z"
+          />
+          <path fill="#fff" d="M6 23Q13 27 19 23Q27 20 32 23Q25 32 14 30Q8 29 6 23Z" />
+          <circle cx="12" cy="20" r="1.5" fill="#153d48" /></svg
+        >Oil Office
+      </h1>
+      <nav id="tools">
+        <button id="treats" aria-haspopup="true" aria-expanded="false"></button>
+        <button id="theme" aria-haspopup="true" aria-expanded="false"></button>
+        <button id="roster" aria-expanded="false"></button>
+        <button id="wide" hidden></button>
+      </nav>
+    </header>
+    <section id="menu" class="pop"></section>
+    <aside id="drawer" class="pop">
+      <div class="title">
+        <h2 id="drawer-title"></h2>
+        <button id="drawer-close"></button>
+      </div>
+      <input id="search" type="search" autocomplete="off" />
+      <nav id="filters"></nav>
+      <div id="people"></div>
+    </aside>
+    <section id="card" class="pop">
+      <div class="title">
+        <h2 id="card-title"></h2>
+        <button id="close"></button>
+      </div>
+      <div id="content"></div>
+    </section>
+    <section id="quick" class="pop" role="menu"></section>
+    <script type="module" src="./panel.mjs"></script>
+  </body>
+</html>
