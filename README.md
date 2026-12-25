@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/readme/hero.svg" width="100%" alt="Oil Office: a live 3D office for your Orca bots and agents">
+  <img src="./assets/readme/hero.webp" width="100%" alt="Oil Office: a live 3D office for your Orca bots and agents">
 </p>
 
 <p align="center">English · <a href="./README.zh-CN.md">简体中文</a></p>
