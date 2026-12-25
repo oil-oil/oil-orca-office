@@ -53,6 +53,15 @@ node scripts/store.mjs                       # icon, cover and screenshots of th
 node scripts/film.mjs && scripts/gif.sh      # the demo, needs ffmpeg and gifsicle
 ```
 
+## Online demo
+
+[The demo](https://oil-oil.github.io/oil-orca-office/) is the real panel from `src/` on a small stand-in for Orca in `pages/`, with an invented team. GitHub Actions builds and publishes it on every push that touches it.
+
+```sh
+npm run pages          # puts the site together in .orca/pages
+npm run pages:smoke    # builds it, then tries it in Chrome at desktop and phone size
+```
+
 ## Where things are
 
 | File in `src/` | Job |

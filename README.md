@@ -1,16 +1,23 @@
 <p align="center">
-  <img src="./assets/readme/hero.webp" width="100%" alt="Oil Office: a live 3D office for your Orca bots and agents">
+  <a href="https://oil-oil.github.io/oil-orca-office/"><img src="./assets/readme/hero.webp" width="100%" alt="Oil Office: a live 3D office for your Orca bots and agents"></a>
 </p>
 
 <p align="center">English · <a href="./README.zh-CN.md">简体中文</a></p>
 
+<p align="center">
+  <a href="https://oil-oil.github.io/oil-orca-office/"><b>▶ Try the live 3D demo</b></a><br>
+  <sub>Nothing to install. It runs in your browser, on a phone too.</sub>
+</p>
+
 Oil Office is a live 3D studio loft plugin for [Orca](https://github.com/stablyai/orca). Your bots and coding agents type at their desks when busy, raise a hand beside a warm lamp when waiting for you, and slack off when idle.
 
 <p align="center">
+  <a href="https://oil-oil.github.io/oil-orca-office/">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/readme/oil-office-demo.webp">
     <img src="./assets/readme/oil-office-demo.gif" width="100%" alt="Oil Office demo: four themes, meeting at the long table, coffee round, whip perk, and outfit switcher">
   </picture>
+  </a>
 </p>
 
 ## Install

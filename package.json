@@ -6,6 +6,8 @@
   "scripts": {
     "build": "node scripts/vendor.mjs",
     "smoke": "node scripts/smoke.mjs",
+    "pages": "node scripts/pages.mjs",
+    "pages:smoke": "node scripts/pages-smoke.mjs",
     "typecheck": "tsc -p .",
     "test": "orca plugin test . --json"
   },

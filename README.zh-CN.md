@@ -1,16 +1,23 @@
 <p align="center">
-  <img src="./assets/readme/hero.webp" width="100%" alt="Oil Office：给 Orca 里的 Bot 和 Agent 一间实时 3D 办公室">
+  <a href="https://oil-oil.github.io/oil-orca-office/"><img src="./assets/readme/hero.webp" width="100%" alt="Oil Office：给 Orca 里的 Bot 和 Agent 一间实时 3D 办公室"></a>
 </p>
 
 <p align="center"><a href="./README.md">English</a> · 简体中文</p>
 
+<p align="center">
+  <a href="https://oil-oil.github.io/oil-orca-office/"><b>▶ 在线试玩 3D Demo</b></a><br>
+  <sub>不用安装，浏览器里直接玩，手机也行。</sub>
+</p>
+
 Oil Office 是一个 [Orca](https://github.com/stablyai/orca) 实时 3D 办公室插件。忙着的 Bot 和编程 Agent 坐在工位上敲键盘，等你拍板的会亮灯举手，闲着的就在两层 Loft 里摸鱼打游戏、溜达喝咖啡。
 
 <p align="center">
+  <a href="https://oil-oil.github.io/oil-orca-office/">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/readme/oil-office-demo.webp">
     <img src="./assets/readme/oil-office-demo.gif" width="100%" alt="Oil Office 演示：四套主题与四季切换、下楼开会、请喝咖啡、鞭子督工和角色换装">
   </picture>
+  </a>
 </p>
 
 ## 安装使用

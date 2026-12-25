@@ -809,10 +809,15 @@ export function stage(
 
   // Drag to pan, right-drag or Shift-drag to turn, two fingers to do both.
   // Gestures may start on a character, so a click only counts without movement.
-  let moved = 0
+  // Fingertips are never quite still, so they get more slack than a mouse.
+  let moved = 0,
+    slack = 5
   surface.addEventListener('contextmenu', (e) => e.preventDefault())
   surface.addEventListener('pointerdown', (e) => {
+    // The first finger down means no other is, even if one was never seen leaving.
+    if (e.isPrimary) pointers.clear()
     if (!pointers.size) moved = 0
+    slack = e.pointerType === 'touch' ? 12 : 5
     pointers.set(e.pointerId, { x: e.clientX, y: e.clientY, turn: e.button === 2 || e.shiftKey })
   })
   addEventListener('pointermove', (e) => {
@@ -820,8 +825,8 @@ export function stage(
     if (!p || !plan) return
     const dx = e.clientX - p.x,
       dy = e.clientY - p.y
-    moved += Math.abs(dx) + Math.abs(dy)
-    if (moved < 5) return
+    moved = Math.max(moved, Math.abs(dx) + Math.abs(dy))
+    if (moved < slack) return
     surface.classList.add('dragging')
     const other = [...pointers].find(([id]) => id !== e.pointerId)?.[1]
     if (other) {
@@ -853,7 +858,7 @@ export function stage(
   surface.addEventListener(
     'click',
     (e) => {
-      if (moved < 5) return
+      if (moved < slack) return
       e.stopPropagation()
       e.preventDefault()
       moved = 0
